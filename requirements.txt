@@ -1,0 +1,36 @@
+# Computational Physics Project Dependencies
+# Scientific Computing Core
+numpy>=1.24.0
+scipy>=1.11.0
+sympy>=1.12
+
+# Visualization
+matplotlib>=3.7.0
+plotly>=5.18.0
+
+# Data Handling
+pandas>=2.0.0
+h5py>=3.9.0
+
+# Numerical Methods & Performance
+numba>=0.58.0
+cython>=3.0.0
+
+# Jupyter & Documentation
+jupyter>=1.0.0
+ipywidgets>=8.1.0
+nbformat>=5.9.0
+
+# Testing & Quality Assurance
+pytest>=7.4.0
+pytest-cov>=4.1.0
+hypothesis>=6.88.0
+
+# Code Quality
+black>=23.0.0
+flake8>=6.1.0
+mypy>=1.6.0
+
+# Animation
+ffmpeg-python>=0.2.0
+
